@@ -347,5 +347,65 @@
       "android"
     ],
     "login": "partial"
+  },
+  {
+    "id": "hsk-prep",
+    "name": "HSK Prep",
+    "url": "https://hsk3prep.com/",
+    "description": "Free HSK 1–2 practice and word lists, plus HSK 3.0 vocabulary with checked pinyin, flashcards, mock tests and speaking practice. Free CSV and Anki downloads for each level.",
+    "category": "exam",
+    "type": "website",
+    "tags": [
+      "hsk",
+      "hsk-3",
+      "flashcards",
+      "mock-tests"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "freemium",
+    "platforms": [
+      "web"
+    ],
+    "login": "partial"
   }
 ]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
