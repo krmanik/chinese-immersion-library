@@ -838,5 +838,32 @@
     "login": "none",
     "subtitles": "free",
     "recommended": true
+  },
+  {
+    "id": "mydramadb",
+    "name": "MyDramaDB",
+    "url": "https://mydramadb.com/zh-Hans/articles",
+    "description": "Read drama news in Simplified or Traditional Chinese and switch to the English edition to check names, dates and episode numbers.",
+    "category": "drama_film",
+    "type": "website",
+    "tags": [
+      "drama",
+      "reading",
+      "news"
+    ],
+    "level": [
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": false,
+    "script": "both",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
 ]

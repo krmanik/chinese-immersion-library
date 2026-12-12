@@ -38,7 +38,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/messages-square.svg" width="14" height="14" alt=""> [Social & Forums](#social--forums) · 14
 - **[Watch](#watch)**
   - <img src="assets/icons/tv.svg" width="14" height="14" alt=""> [Streaming Platforms](#streaming-platforms) · 21
-  - <img src="assets/icons/clapperboard.svg" width="14" height="14" alt=""> [Drama & Film](#drama--film) · 24
+  - <img src="assets/icons/clapperboard.svg" width="14" height="14" alt=""> [Drama & Film](#drama--film) · 25
   - <img src="assets/icons/sparkles.svg" width="14" height="14" alt=""> [Variety & Talk Shows](#variety--talk-shows) · 11
   - <img src="assets/icons/drama.svg" width="14" height="14" alt=""> [Comedy & Crosstalk](#comedy--crosstalk) · 16
   - <img src="assets/icons/video.svg" width="14" height="14" alt=""> [Documentaries](#documentaries) · 10
@@ -54,7 +54,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**771 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**772 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
@@ -799,6 +799,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 
 <img src="assets/icons/globe.svg" width="16" height="16" alt=""> **Websites**
 
+- [MyDramaDB](https://mydramadb.com/zh-Hans/articles) - Read drama news in Simplified or Traditional Chinese and switch to the English edition to check names, dates and episode numbers. <sub>Intermediate–Advanced · 简繁 · Global · Bilingual</sub>
 - [MyDramaList](https://mydramalist.com/) - Community database of Chinese and Asian dramas. <sub>All levels · 简繁 · Global · English</sub>
 - [豆瓣电影 Douban Movies](https://movie.douban.com/) - Chinese film and TV database with reviews and ratings. <sub>Intermediate–Advanced · 简 · CN · Some content needs login</sub>
 

@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "48700dacb2fb",
- "count": 771,
+ "data_version": "f4178c6bfdc7",
+ "count": 772,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -248,7 +248,7 @@
    "icon": "film.fill",
    "web_icon": "clapperboard",
    "description": "Official channels with full Chinese dramas and films.",
-   "count": 24,
+   "count": 25,
    "path": "categories/drama_film.json"
   },
   {
