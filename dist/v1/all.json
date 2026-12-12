@@ -1,6 +1,6 @@
 {
- "data_version": "48700dacb2fb",
- "count": 771,
+ "data_version": "f4178c6bfdc7",
+ "count": 772,
  "resources": [
   {
    "id": "acquire-mandarin",
@@ -15815,6 +15815,34 @@
     "youtube_channel_id": "UCnUQ8urh9t0vlHluTJdVLTg"
    },
    "image": "https://yt3.googleusercontent.com/vbBLvv_JG2h3aIv8yHipTVpxTeXzVKb1f9T1bhpo69oOVXk260D-JBuzHYk2e6K4TcpdeYGI4A=s900-c-k-c0x00ffffff-no-rj"
+  },
+  {
+   "id": "mydramadb",
+   "name": "MyDramaDB",
+   "url": "https://mydramadb.com/zh-Hans/articles",
+   "description": "Read drama news in Simplified or Traditional Chinese and switch to the English edition to check names, dates and episode numbers.",
+   "category": "drama_film",
+   "type": "website",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "both",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "drama",
+    "news",
+    "reading"
+   ],
+   "for_learners": false,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
   },
   {
    "id": "mydramalist",
