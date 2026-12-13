@@ -1,6 +1,6 @@
 {
- "data_version": "f4178c6bfdc7",
- "count": 772,
+ "data_version": "01365b7f5f1a",
+ "count": 773,
  "resources": [
   {
    "id": "acquire-mandarin",
@@ -6860,6 +6860,36 @@
    "pricing": "free",
    "tags": [
     "hsk",
+    "mock-tests"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "partial",
+   "recommended": false
+  },
+  {
+   "id": "hsk-prep",
+   "name": "HSK Prep",
+   "url": "https://hsk3prep.com/",
+   "description": "Free HSK 1–2 practice and word lists, plus HSK 3.0 vocabulary with checked pinyin, flashcards, mock tests and speaking practice. Free CSV and Anki downloads for each level.",
+   "category": "exam",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "flashcards",
+    "hsk",
+    "hsk-3",
     "mock-tests"
    ],
    "for_learners": true,

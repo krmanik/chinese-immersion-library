@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "f4178c6bfdc7",
- "count": 772,
+ "data_version": "01365b7f5f1a",
+ "count": 773,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -83,7 +83,7 @@
    "icon": "checkmark.seal.fill",
    "web_icon": "badge-check",
    "description": "Official exam sites, mock tests and level lists.",
-   "count": 12,
+   "count": 13,
    "path": "categories/exam.json"
   },
   {
