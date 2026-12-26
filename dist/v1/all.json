@@ -1,6 +1,6 @@
 {
- "data_version": "dcffe7e72028",
- "count": 783,
+ "data_version": "72df0605eee0",
+ "count": 784,
  "resources": [
   {
    "id": "acquire-mandarin",
@@ -630,8 +630,8 @@
   },
   {
    "id": "diane-neubauer",
-   "name": "Diane Neubauer 杜雁子",
-   "url": "https://www.youtube.com/@DianeNeubauer",
+   "name": "Diane Austen 杜雁子 (formerly Diane Neubauer)",
+   "url": "https://www.youtube.com/@DianeAustenChinese",
    "description": "Comprehension-based teacher channel with beginner Mandarin and reading playlists.",
    "category": "learn_video",
    "type": "youtube",
@@ -4714,11 +4714,7 @@
     "web"
    ],
    "login": "partial",
-   "recommended": false,
-   "feed": {
-    "format": "rss",
-    "url": "https://mandarinmatrix.org/feed/"
-   }
+   "recommended": false
   },
   {
    "id": "pandaist",
@@ -5552,6 +5548,33 @@
     "web"
    ],
    "login": "partial",
+   "recommended": false
+  },
+  {
+   "id": "minglecue-mandarin-conversation-pairs",
+   "name": "聊一句，再追问 MingleCue Mandarin Conversation Pairs",
+   "url": "https://minglecue.com/human-bingo-questions/#mandarin",
+   "description": "Free one-page printable (PDF) with 16 Mandarin questions and a follow-up for each, for a ten-minute conversation activity in pairs.",
+   "category": "courses",
+   "type": "website",
+   "level": [
+    "intermediate"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "conversation",
+    "printable",
+    "speaking"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
    "recommended": false
   },
   {
@@ -16267,6 +16290,42 @@
    "image": "https://yt3.googleusercontent.com/iI9wCyPjt51JS1jObvCKs7n9GCxjDVT7w7wVgTs6ehgDwswVysdYxIEbusqigsJADtlJ-72X75c=s900-c-k-c0x00ffffff-no-rj"
   },
   {
+   "id": "youku-youtube",
+   "name": "YOUKU COSTUME 优酷古装",
+   "url": "https://www.youtube.com/@youkucostume",
+   "description": "Official Youku channel for costume dramas, with full episodes and multilingual subtitles.",
+   "category": "drama_film",
+   "type": "youtube",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "cn",
+   "language": "zh",
+   "pricing": "free",
+   "tags": [
+    "drama"
+   ],
+   "for_learners": false,
+   "dialect": "mandarin",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "login": "none",
+   "recommended": false,
+   "feed": {
+    "format": "youtube",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDL8iG133RjNk1lj8yszILw"
+   },
+   "ids": {
+    "youtube_channel_id": "UCDL8iG133RjNk1lj8yszILw"
+   },
+   "image": "https://yt3.googleusercontent.com/UxIqHPkcjDbMkYpe9Xy9PdiUytlu0irwThqGSOEDjZvlHnOgjHJALhFif2o55CbRRnG6FhcFJg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  {
    "id": "youku-movie",
    "name": "YOUKU MOVIE 优酷电影",
    "url": "https://www.youtube.com/@youkumovie",
@@ -16301,42 +16360,6 @@
     "youtube_channel_id": "UCE2UHXGOlqotRJgEWl_tiMw"
    },
    "image": "https://yt3.googleusercontent.com/gzm9VCPYvWahg_EfeTy58JNSVt9Mb2LnmRb7WxdFXnj1-dCW0lAqBHe6F7ijNeLEIRG2hqjPsQ=s900-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "id": "youku-youtube",
-   "name": "YOUKU 优酷",
-   "url": "https://www.youtube.com/@youku-official",
-   "description": "Official Youku channel: dramas with multilingual subtitles.",
-   "category": "drama_film",
-   "type": "youtube",
-   "level": [
-    "intermediate",
-    "advanced"
-   ],
-   "script": "simplified",
-   "region": "cn",
-   "language": "zh",
-   "pricing": "free",
-   "tags": [
-    "drama"
-   ],
-   "for_learners": false,
-   "dialect": "mandarin",
-   "platforms": [
-    "web",
-    "ios",
-    "android"
-   ],
-   "login": "none",
-   "recommended": false,
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYQPTeY3HOk0BprrGuCWCaA"
-   },
-   "ids": {
-    "youtube_channel_id": "UCYQPTeY3HOk0BprrGuCWCaA"
-   },
-   "image": "https://yt3.googleusercontent.com/l7fIGWIeTNPqCPlNXQVvbHk4iMaK8OVY_kNzVW2Qka9MYHKlnz6exbZfm8CUhQHU_nEBl-9Vsw=s900-c-k-c0x00ffffff-no-rj"
   },
   {
    "id": "youku-chinese-drama",
@@ -17938,7 +17961,7 @@
   {
    "id": "ru-guo-guo-bao-hui-shuo-hua",
    "name": "如果国宝会说话 (CCTV)",
-   "url": "https://tv.cctv.com/2018/01/02/VIDA1514868883838179.shtml",
+   "url": "https://tv.cctv.com/2017/12/29/VIDAMZlRMuEdLK4MFt2vlhmC171229.shtml",
    "description": "5-minute episodes on national treasures.",
    "category": "documentary",
    "type": "website",
@@ -20577,10 +20600,10 @@
   {
    "id": "link-click",
    "name": "时光代理人 Link Click",
-   "url": "https://www.youtube.com/@时光LinkClick",
-   "description": "Official Link Click clips and episodes.",
+   "url": "https://www.bilibili.com/bangumi/media/md28230742/",
+   "description": "Official Bilibili page for the time-travel mystery series. Episode 1 is free; the rest need a Bilibili membership.",
    "category": "animation",
-   "type": "youtube",
+   "type": "website",
    "level": [
     "intermediate",
     "advanced"
@@ -20588,7 +20611,7 @@
    "script": "simplified",
    "region": "cn",
    "language": "zh",
-   "pricing": "free",
+   "pricing": "freemium",
    "tags": [
     "donghua"
    ],
@@ -20599,16 +20622,8 @@
     "ios",
     "android"
    ],
-   "login": "none",
-   "recommended": true,
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC40HIPkcYVQ_5r2-vhQs9Lw"
-   },
-   "ids": {
-    "youtube_channel_id": "UC40HIPkcYVQ_5r2-vhQs9Lw"
-   },
-   "image": "https://yt3.googleusercontent.com/hIAJd4RMpPgS2Ek7rb6zFW631nS4XwK6iDR2f7jLewPgO7kiy9dOdcZfCo1zrBRYnxo_5L0Xdw=s900-c-k-c0x00ffffff-no-rj"
+   "login": "partial",
+   "recommended": false
   },
   {
    "id": "the-legend-of-hei",

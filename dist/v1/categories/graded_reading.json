@@ -8,7 +8,7 @@
   "web_icon": "book-open",
   "description": "Graded readers, levelled news and stories for learners."
  },
- "data_version": "dcffe7e72028",
+ "data_version": "72df0605eee0",
  "count": 25,
  "resources": [
   {
@@ -549,11 +549,7 @@
     "web"
    ],
    "login": "partial",
-   "recommended": false,
-   "feed": {
-    "format": "rss",
-    "url": "https://mandarinmatrix.org/feed/"
-   }
+   "recommended": false
   },
   {
    "id": "pandaist",

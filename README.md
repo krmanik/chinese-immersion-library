@@ -18,7 +18,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/circle-play.svg" width="14" height="14" alt=""> [Learn Chinese: Video](#learn-chinese-video) · 61
   - <img src="assets/icons/headphones.svg" width="14" height="14" alt=""> [Learn Chinese: Podcasts](#learn-chinese-podcasts) · 53
   - <img src="assets/icons/book-open.svg" width="14" height="14" alt=""> [Graded Reading](#graded-reading) · 25
-  - <img src="assets/icons/graduation-cap.svg" width="14" height="14" alt=""> [Courses & Grammar](#courses--grammar) · 24
+  - <img src="assets/icons/graduation-cap.svg" width="14" height="14" alt=""> [Courses & Grammar](#courses--grammar) · 25
   - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 29
   - <img src="assets/icons/smartphone.svg" width="14" height="14" alt=""> [Learning Apps](#learning-apps) · 18
   - <img src="assets/icons/badge-check.svg" width="14" height="14" alt=""> [HSK & TOCFL](#hsk--tocfl) · 15
@@ -54,7 +54,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**783 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**784 resources, 136 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
@@ -81,7 +81,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Chloe Chinese Class](https://www.youtube.com/@chloechinesecoach) - Learner podcasts, conversations, story lessons and vlogs about life in China. <sub>*For learners* · Beginner–Intermediate · 简 · CN</sub>
 - [Crazie Laoshi](https://www.youtube.com/@CrazieLaoshi) - Story-based teaching with many beginner-friendly playlists. <sub>*For learners* · Beginner · 简 · CN</sub>
 - [Dashu Mandarin 大叔中文](https://www.youtube.com/@dashumandarin) - Unscripted conversations between teachers and guests on China and culture. <sub>*For learners* · Intermediate–Advanced · 简 · CN · Subtitles</sub>
-- [Diane Neubauer 杜雁子](https://www.youtube.com/@DianeNeubauer) - Comprehension-based teacher channel with beginner Mandarin and reading playlists. <sub>*For learners* · Beginner · 简 · CN</sub>
+- [Diane Austen 杜雁子 (formerly Diane Neubauer)](https://www.youtube.com/@DianeAustenChinese) - Comprehension-based teacher channel with beginner Mandarin and reading playlists. <sub>*For learners* · Beginner · 简 · CN</sub>
 - [Du Chinese](https://www.youtube.com/@DuChinese) - Video versions of Du Chinese graded lessons. <sub>*For learners* · Beginner–Intermediate · 简 · CN</sub>
 - [Easy Mandarin](https://www.youtube.com/@EasyMandarin) - Street interviews in China and Taiwan with Chinese, pinyin and English subtitles. <sub>**Pick** · *For learners* · Intermediate–Advanced · 简 · CN · Bilingual · Subtitles</sub>
 - [Everyday Chinese](https://www.youtube.com/@EverydayChinese) - Situational dialogues for daily life: shopping, doctor, travel and more. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual</sub>
@@ -257,6 +257,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Sinosplice](https://www.sinosplice.com/) - Long-running blog on Mandarin learning and linguistics by John Pasden. <sub>*For learners* · All levels · 简 · CN · English</sub>
 - [Yabla Chinese Pinyin Chart](https://chinese.yabla.com/chinese-pinyin-chart.php) - Pinyin chart with native speaker audio for all tones. <sub>*For learners* · Beginner · 简 · CN · English</sub>
 - [Yoyo Chinese](https://yoyochinese.com/) - Video courses on pronunciation, grammar, conversation and characters. <sub>*For learners* · Beginner–Intermediate · 简 · CN · English · Paid · Some content needs login</sub>
+- [聊一句，再追问 MingleCue Mandarin Conversation Pairs](https://minglecue.com/human-bingo-questions/#mandarin) - Free one-page printable (PDF) with 16 Mandarin questions and a follow-up for each, for a ten-minute conversation activity in pairs. <sub>*For learners* · Intermediate · 简 · Global · Bilingual</sub>
 
 [Back to contents](#contents)
 
@@ -830,8 +831,8 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Mediacorp Drama](https://www.youtube.com/@MediacorpDrama) - Full Singaporean Chinese dramas from Mediacorp. <sub>Intermediate–Advanced · 简 · SG</sub>
 - [Tencent Video 腾讯视频](https://www.youtube.com/@TencentVideo) - Official Tencent Video channel with full dramas. <sub>Intermediate–Advanced · 简 · CN · Subtitles</sub>
 - [WeTV English](https://www.youtube.com/@WeTVEnglish) - Chinese dramas with English subtitles. <sub>Intermediate–Advanced · 简 · CN · Bilingual · Subtitles</sub>
+- [YOUKU COSTUME 优酷古装](https://www.youtube.com/@youkucostume) - Official Youku channel for costume dramas, with full episodes and multilingual subtitles. <sub>Intermediate–Advanced · 简 · CN</sub>
 - [YOUKU MOVIE 优酷电影](https://www.youtube.com/@youkumovie) - Full-length Chinese films from Youku. <sub>Intermediate–Advanced · 简 · CN</sub>
-- [YOUKU 优酷](https://www.youtube.com/@youku-official) - Official Youku channel: dramas with multilingual subtitles. <sub>Intermediate–Advanced · 简 · CN</sub>
 - [优酷华语剧场 Youku Chinese Drama](https://www.youtube.com/@youkuhuayu) - Full Chinese dramas from Youku, many with subtitles. <sub>**Pick** · Intermediate–Advanced · 简 · CN</sub>
 - [公視戲劇 PTS Drama](https://www.youtube.com/@ptsdrama) - Full dramas from Taiwan's public broadcaster, known for high-quality series. <sub>Intermediate–Advanced · 繁 · TW</sub>
 - [华语老电影 Chinese Old Movies](https://www.youtube.com/@Chineseoldmovie) - Older mainland Chinese films, uploaded in full. <sub>Intermediate–Advanced · 简 · CN</sub>
@@ -907,7 +908,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Bilibili 纪录片](https://www.bilibili.com/documentary/) - Bilibili's documentary channel. <sub>Advanced · 简 · CN · Some content needs login</sub>
 - [CCTV 纪录频道 (cctv.com)](https://tv.cctv.com/cctv9/) - Watch CCTV-9 documentaries online. <sub>Advanced · 简 · CN</sub>
 - [人生一串](https://www.bilibili.com/bangumi/media/md134912/) - Bilibili documentary on Chinese street barbecue culture. <sub>Advanced · 简 · CN · Some content needs login</sub>
-- [如果国宝会说话 (CCTV)](https://tv.cctv.com/2018/01/02/VIDA1514868883838179.shtml) - 5-minute episodes on national treasures. <sub>Advanced · 简 · CN</sub>
+- [如果国宝会说话 (CCTV)](https://tv.cctv.com/2017/12/29/VIDAMZlRMuEdLK4MFt2vlhmC171229.shtml) - 5-minute episodes on national treasures. <sub>Advanced · 简 · CN</sub>
 - [我在故宫修文物](https://www.bilibili.com/bangumi/media/md28228731/) - Restoring relics inside the Forbidden City. <sub>Advanced · 简 · CN · Some content needs login</sub>
 
 <img src="assets/icons/youtube.svg" width="16" height="16" alt=""> **YouTube**
@@ -1032,6 +1033,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [中国奇谭 Yao-Chinese Folktales](https://www.bilibili.com/bangumi/media/md28339735/) - Anthology of folktale-inspired shorts by Shanghai Animation Film Studio. <sub>Intermediate–Advanced · 简 · CN · Some content needs login</sub>
 - [哔哩哔哩国创 Bilibili Guochuang](https://www.bilibili.com/guochuang/) - Bilibili's hub for Chinese animation (国创). <sub>Intermediate–Advanced · 简 · CN · Some content needs login</sub>
 - [哔哩哔哩番剧 Bilibili Anime](https://www.bilibili.com/anime/) - Licensed anime with Chinese subtitles. <sub>Intermediate–Advanced · 简 · CN · Freemium · Some content needs login</sub>
+- [时光代理人 Link Click](https://www.bilibili.com/bangumi/media/md28230742/) - Official Bilibili page for the time-travel mystery series. Episode 1 is free; the rest need a Bilibili membership. <sub>Intermediate–Advanced · 简 · CN · Freemium · Some content needs login</sub>
 - [腾讯视频动漫 Tencent Animation](https://v.qq.com/channel/cartoon) - Tencent Video's donghua channel: 斗罗大陆, 一人之下, 狐妖小红娘. <sub>Intermediate–Advanced · 简 · CN · Some content needs login</sub>
 
 <img src="assets/icons/youtube.svg" width="16" height="16" alt=""> **YouTube**
@@ -1041,7 +1043,6 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Tencent Video Animation](https://www.youtube.com/@TencentVideoAnimation) - Official donghua episodes from Tencent with subtitles. <sub>Intermediate–Advanced · 简 · CN · Subtitles</sub>
 - [Yuewen Animation](https://www.youtube.com/@yuewenanimation) - Donghua adapted from Yuewen web novels. <sub>Intermediate–Advanced · 简 · CN · Subtitles</sub>
 - [六道无鱼动画工作室 (雾山五行)](https://www.youtube.com/@六道无鱼动画工作室) - Studio behind Fog Hill of Five Elements. <sub>Intermediate–Advanced · 简 · CN</sub>
-- [时光代理人 Link Click](https://www.youtube.com/@时光LinkClick) - Official Link Click clips and episodes. <sub>**Pick** · Intermediate–Advanced · 简 · CN</sub>
 - [羅小黑戰記 The Legend of Hei](https://www.youtube.com/@luoxiaohei) - Official channel of the beloved Chinese animated series and film. <sub>**Pick** · Intermediate · 简 · CN</sub>
 
 <img src="assets/icons/tv.svg" width="16" height="16" alt=""> **Bilibili**

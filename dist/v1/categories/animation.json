@@ -8,7 +8,7 @@
   "web_icon": "wand-sparkles",
   "description": "Chinese animation hubs and official channels."
  },
- "data_version": "dcffe7e72028",
+ "data_version": "72df0605eee0",
  "count": 13,
  "resources": [
   {
@@ -340,10 +340,10 @@
   {
    "id": "link-click",
    "name": "时光代理人 Link Click",
-   "url": "https://www.youtube.com/@时光LinkClick",
-   "description": "Official Link Click clips and episodes.",
+   "url": "https://www.bilibili.com/bangumi/media/md28230742/",
+   "description": "Official Bilibili page for the time-travel mystery series. Episode 1 is free; the rest need a Bilibili membership.",
    "category": "animation",
-   "type": "youtube",
+   "type": "website",
    "level": [
     "intermediate",
     "advanced"
@@ -351,7 +351,7 @@
    "script": "simplified",
    "region": "cn",
    "language": "zh",
-   "pricing": "free",
+   "pricing": "freemium",
    "tags": [
     "donghua"
    ],
@@ -362,16 +362,8 @@
     "ios",
     "android"
    ],
-   "login": "none",
-   "recommended": true,
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC40HIPkcYVQ_5r2-vhQs9Lw"
-   },
-   "ids": {
-    "youtube_channel_id": "UC40HIPkcYVQ_5r2-vhQs9Lw"
-   },
-   "image": "https://yt3.googleusercontent.com/hIAJd4RMpPgS2Ek7rb6zFW631nS4XwK6iDR2f7jLewPgO7kiy9dOdcZfCo1zrBRYnxo_5L0Xdw=s900-c-k-c0x00ffffff-no-rj"
+   "login": "partial",
+   "recommended": false
   },
   {
    "id": "the-legend-of-hei",

@@ -8,7 +8,7 @@
   "web_icon": "clapperboard",
   "description": "Official channels with full Chinese dramas and films."
  },
- "data_version": "dcffe7e72028",
+ "data_version": "72df0605eee0",
  "count": 25,
  "resources": [
   {
@@ -361,6 +361,42 @@
    "image": "https://yt3.googleusercontent.com/iI9wCyPjt51JS1jObvCKs7n9GCxjDVT7w7wVgTs6ehgDwswVysdYxIEbusqigsJADtlJ-72X75c=s900-c-k-c0x00ffffff-no-rj"
   },
   {
+   "id": "youku-youtube",
+   "name": "YOUKU COSTUME 优酷古装",
+   "url": "https://www.youtube.com/@youkucostume",
+   "description": "Official Youku channel for costume dramas, with full episodes and multilingual subtitles.",
+   "category": "drama_film",
+   "type": "youtube",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "cn",
+   "language": "zh",
+   "pricing": "free",
+   "tags": [
+    "drama"
+   ],
+   "for_learners": false,
+   "dialect": "mandarin",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "login": "none",
+   "recommended": false,
+   "feed": {
+    "format": "youtube",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDL8iG133RjNk1lj8yszILw"
+   },
+   "ids": {
+    "youtube_channel_id": "UCDL8iG133RjNk1lj8yszILw"
+   },
+   "image": "https://yt3.googleusercontent.com/UxIqHPkcjDbMkYpe9Xy9PdiUytlu0irwThqGSOEDjZvlHnOgjHJALhFif2o55CbRRnG6FhcFJg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  {
    "id": "youku-movie",
    "name": "YOUKU MOVIE 优酷电影",
    "url": "https://www.youtube.com/@youkumovie",
@@ -395,42 +431,6 @@
     "youtube_channel_id": "UCE2UHXGOlqotRJgEWl_tiMw"
    },
    "image": "https://yt3.googleusercontent.com/gzm9VCPYvWahg_EfeTy58JNSVt9Mb2LnmRb7WxdFXnj1-dCW0lAqBHe6F7ijNeLEIRG2hqjPsQ=s900-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "id": "youku-youtube",
-   "name": "YOUKU 优酷",
-   "url": "https://www.youtube.com/@youku-official",
-   "description": "Official Youku channel: dramas with multilingual subtitles.",
-   "category": "drama_film",
-   "type": "youtube",
-   "level": [
-    "intermediate",
-    "advanced"
-   ],
-   "script": "simplified",
-   "region": "cn",
-   "language": "zh",
-   "pricing": "free",
-   "tags": [
-    "drama"
-   ],
-   "for_learners": false,
-   "dialect": "mandarin",
-   "platforms": [
-    "web",
-    "ios",
-    "android"
-   ],
-   "login": "none",
-   "recommended": false,
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYQPTeY3HOk0BprrGuCWCaA"
-   },
-   "ids": {
-    "youtube_channel_id": "UCYQPTeY3HOk0BprrGuCWCaA"
-   },
-   "image": "https://yt3.googleusercontent.com/l7fIGWIeTNPqCPlNXQVvbHk4iMaK8OVY_kNzVW2Qka9MYHKlnz6exbZfm8CUhQHU_nEBl-9Vsw=s900-c-k-c0x00ffffff-no-rj"
   },
   {
    "id": "youku-chinese-drama",

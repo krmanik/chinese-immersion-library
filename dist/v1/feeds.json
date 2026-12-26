@@ -1,6 +1,6 @@
 {
- "data_version": "dcffe7e72028",
- "count": 449,
+ "data_version": "72df0605eee0",
+ "count": 447,
  "feeds": [
   {
    "id": "acquire-mandarin",
@@ -191,7 +191,7 @@
   },
   {
    "id": "diane-neubauer",
-   "name": "Diane Neubauer 杜雁子",
+   "name": "Diane Austen 杜雁子 (formerly Diane Neubauer)",
    "category": "learn_video",
    "type": "youtube",
    "feed": {
@@ -1294,16 +1294,6 @@
    "feed": {
     "format": "rss",
     "url": "https://mandarincompanion.com/feed/"
-   }
-  },
-  {
-   "id": "mandarin-matrix",
-   "name": "Mandarin Matrix",
-   "category": "graded_reading",
-   "type": "website",
-   "feed": {
-    "format": "rss",
-    "url": "https://mandarinmatrix.org/feed/"
    }
   },
   {
@@ -2670,6 +2660,17 @@
    "image": "https://yt3.googleusercontent.com/iI9wCyPjt51JS1jObvCKs7n9GCxjDVT7w7wVgTs6ehgDwswVysdYxIEbusqigsJADtlJ-72X75c=s900-c-k-c0x00ffffff-no-rj"
   },
   {
+   "id": "youku-youtube",
+   "name": "YOUKU COSTUME 优酷古装",
+   "category": "drama_film",
+   "type": "youtube",
+   "feed": {
+    "format": "youtube",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDL8iG133RjNk1lj8yszILw"
+   },
+   "image": "https://yt3.googleusercontent.com/UxIqHPkcjDbMkYpe9Xy9PdiUytlu0irwThqGSOEDjZvlHnOgjHJALhFif2o55CbRRnG6FhcFJg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  {
    "id": "youku-movie",
    "name": "YOUKU MOVIE 优酷电影",
    "category": "drama_film",
@@ -2679,17 +2680,6 @@
     "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCE2UHXGOlqotRJgEWl_tiMw"
    },
    "image": "https://yt3.googleusercontent.com/gzm9VCPYvWahg_EfeTy58JNSVt9Mb2LnmRb7WxdFXnj1-dCW0lAqBHe6F7ijNeLEIRG2hqjPsQ=s900-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "id": "youku-youtube",
-   "name": "YOUKU 优酷",
-   "category": "drama_film",
-   "type": "youtube",
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYQPTeY3HOk0BprrGuCWCaA"
-   },
-   "image": "https://yt3.googleusercontent.com/l7fIGWIeTNPqCPlNXQVvbHk4iMaK8OVY_kNzVW2Qka9MYHKlnz6exbZfm8CUhQHU_nEBl-9Vsw=s900-c-k-c0x00ffffff-no-rj"
   },
   {
    "id": "youku-chinese-drama",
@@ -3822,17 +3812,6 @@
     "url": "https://rsshub.app/bilibili/user/video/401742377"
    },
    "image": "https://i2.hdslb.com/bfs/face/e63bacc8b9e68f59f401cc41728a99262ba661a3.jpg"
-  },
-  {
-   "id": "link-click",
-   "name": "时光代理人 Link Click",
-   "category": "animation",
-   "type": "youtube",
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC40HIPkcYVQ_5r2-vhQs9Lw"
-   },
-   "image": "https://yt3.googleusercontent.com/hIAJd4RMpPgS2Ek7rb6zFW631nS4XwK6iDR2f7jLewPgO7kiy9dOdcZfCo1zrBRYnxo_5L0Xdw=s900-c-k-c0x00ffffff-no-rj"
   },
   {
    "id": "the-legend-of-hei",

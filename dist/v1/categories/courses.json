@@ -8,8 +8,8 @@
   "web_icon": "graduation-cap",
   "description": "Courses, grammar references, pronunciation and learning guides."
  },
- "data_version": "dcffe7e72028",
- "count": 24,
+ "data_version": "72df0605eee0",
+ "count": 25,
  "resources": [
   {
    "id": "chinese-boost",
@@ -673,6 +673,33 @@
     "web"
    ],
    "login": "partial",
+   "recommended": false
+  },
+  {
+   "id": "minglecue-mandarin-conversation-pairs",
+   "name": "聊一句，再追问 MingleCue Mandarin Conversation Pairs",
+   "url": "https://minglecue.com/human-bingo-questions/#mandarin",
+   "description": "Free one-page printable (PDF) with 16 Mandarin questions and a follow-up for each, for a ten-minute conversation activity in pairs.",
+   "category": "courses",
+   "type": "website",
+   "level": [
+    "intermediate"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "conversation",
+    "printable",
+    "speaking"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
    "recommended": false
   }
  ]

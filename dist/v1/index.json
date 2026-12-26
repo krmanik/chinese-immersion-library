@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "dcffe7e72028",
- "count": 783,
+ "data_version": "72df0605eee0",
+ "count": 784,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -50,7 +50,7 @@
    "icon": "graduationcap.fill",
    "web_icon": "graduation-cap",
    "description": "Courses, grammar references, pronunciation and learning guides.",
-   "count": 24,
+   "count": 25,
    "path": "categories/courses.json"
   },
   {
@@ -635,6 +635,7 @@
    "pop-culture",
    "portal",
    "pranks",
+   "printable",
    "product",
    "productivity",
    "pronunciation",
