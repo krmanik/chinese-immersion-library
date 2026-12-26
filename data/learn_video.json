@@ -2,10 +2,10 @@
   {
     "id": "lazy-chinese",
     "name": "Lazy Chinese",
-    "url": "https://www.youtube.com/@Lazy-Chinese",
+    "url": "https://www.lazychinese.com/",
     "description": "Chinese-only comprehensible-input stories, culture and casual talk with visual support.",
     "category": "learn_video",
-    "type": "youtube",
+    "type": "website",
     "tags": [
       "comprehensible-input",
       "stories"
@@ -19,23 +19,12 @@
     "region": "cn",
     "dialect": "mandarin",
     "language": "zh",
-    "pricing": "free",
+    "pricing": "freemium",
     "platforms": [
-      "web",
-      "ios",
-      "android"
+      "web"
     ],
-    "ids": {
-      "youtube_channel_id": "UCjSFDgRCzh_1ZPhxChVgK7Q"
-    },
-    "image": "https://yt3.googleusercontent.com/jwxSWhwhNv0nckyrslp6GDNUe-9ZFMp_GQMc4dsqFW8Gt8ZBU2VcaqBiQqoX98QUAtDVYWGTV4k=s900-c-k-c0x00ffffff-no-rj",
-    "feed": {
-      "format": "youtube",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjSFDgRCzh_1ZPhxChVgK7Q"
-    },
-    "login": "none",
-    "subtitles": "free",
-    "recommended": true
+    "login": "partial",
+    "notes": "The YouTube channel (@Lazy-Chinese) was suspended in December 2026 after a hacking incident, according to the site; the videos are still available here."
   },
   {
     "id": "mandarin-click",
