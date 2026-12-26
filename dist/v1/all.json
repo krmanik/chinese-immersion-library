@@ -1,6 +1,6 @@
 {
- "data_version": "f7bc4d550a11",
- "count": 782,
+ "data_version": "dcffe7e72028",
+ "count": 783,
  "resources": [
   {
    "id": "acquire-mandarin",
@@ -13570,6 +13570,33 @@
    "tags": [
     "fables",
     "public-domain"
+   ],
+   "for_learners": false,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
+  },
+  {
+   "id": "coal-in-the-snow",
+   "name": "雪中送炭 Coal in the Snow",
+   "url": "https://coalinthesnow.org/zh/",
+   "description": "Short true stories in Chinese and English side by side, with optional pinyin, about people from other countries who helped China.",
+   "category": "stories",
+   "type": "website",
+   "level": [
+    "intermediate"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "history",
+    "parallel-text",
+    "pinyin"
    ],
    "for_learners": false,
    "dialect": "mandarin",

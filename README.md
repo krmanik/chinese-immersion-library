@@ -30,7 +30,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/trending-up.svg" width="14" height="14" alt=""> [Business & Finance](#business--finance) · 19
   - <img src="assets/icons/atom.svg" width="14" height="14" alt=""> [Science & Knowledge](#science--knowledge) · 23
   - <img src="assets/icons/landmark.svg" width="14" height="14" alt=""> [History & Culture](#history--culture) · 16
-  - <img src="assets/icons/feather.svg" width="14" height="14" alt=""> [Stories & Essays](#stories--essays) · 6
+  - <img src="assets/icons/feather.svg" width="14" height="14" alt=""> [Stories & Essays](#stories--essays) · 7
   - <img src="assets/icons/book-text.svg" width="14" height="14" alt=""> [Web Novels](#web-novels) · 15
   - <img src="assets/icons/scroll-text.svg" width="14" height="14" alt=""> [Literature & Classics](#literature--classics) · 13
   - <img src="assets/icons/library.svg" width="14" height="14" alt=""> [Books & E-books](#books--e-books) · 9
@@ -54,7 +54,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**782 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**783 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
@@ -664,6 +664,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [故事365 Gushi365](https://www.gushi365.com/) - Thousands of short children's stories, fairy tales, fables and idiom stories (成语故事) in simple Chinese. <sub>**Pick** · Beginner–Intermediate · 简 · CN</sub>
 - [文章吧 Wenzhangba](https://www.wenzhangba.com/) - Collected short prose, life essays and well-known passages for reading and copying out. <sub>Intermediate–Advanced · 简 · CN</sub>
 - [维基文库 童话 Fairy Tales on Wikisource](https://zh.wikisource.org/wiki/Category:%E7%AB%A5%E8%A9%B1) - Public-domain fairy tales and fables in Chinese (Andersen, Grimm, Aesop and Chinese folk tales). <sub>Intermediate–Advanced · 简繁 · Global</sub>
+- [雪中送炭 Coal in the Snow](https://coalinthesnow.org/zh/) - Short true stories in Chinese and English side by side, with optional pinyin, about people from other countries who helped China. <sub>Intermediate · 简 · Global · Bilingual</sub>
 
 [Back to contents](#contents)
 

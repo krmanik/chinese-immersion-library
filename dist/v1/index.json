@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "f7bc4d550a11",
- "count": 782,
+ "data_version": "dcffe7e72028",
+ "count": 783,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -171,7 +171,7 @@
    "icon": "book.closed.fill",
    "web_icon": "feather",
    "description": "Children's stories, fables, idiom stories, student essays and short prose: short native texts that suit learners.",
-   "count": 6,
+   "count": 7,
    "path": "categories/stories.json"
   },
   {
@@ -621,6 +621,7 @@
    "open-source",
    "original",
    "outdoor",
+   "parallel-text",
    "philosophy",
    "phonology",
    "phrases",
