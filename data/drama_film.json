@@ -110,9 +110,9 @@
   },
   {
     "id": "youku-youtube",
-    "name": "YOUKU 优酷",
-    "url": "https://www.youtube.com/@youku-official",
-    "description": "Official Youku channel: dramas with multilingual subtitles.",
+    "name": "YOUKU COSTUME 优酷古装",
+    "url": "https://www.youtube.com/@youkucostume",
+    "description": "Official Youku channel for costume dramas, with full episodes and multilingual subtitles.",
     "category": "drama_film",
     "type": "youtube",
     "tags": [
@@ -134,12 +134,12 @@
       "android"
     ],
     "ids": {
-      "youtube_channel_id": "UCYQPTeY3HOk0BprrGuCWCaA"
+      "youtube_channel_id": "UCDL8iG133RjNk1lj8yszILw"
     },
-    "image": "https://yt3.googleusercontent.com/l7fIGWIeTNPqCPlNXQVvbHk4iMaK8OVY_kNzVW2Qka9MYHKlnz6exbZfm8CUhQHU_nEBl-9Vsw=s900-c-k-c0x00ffffff-no-rj",
+    "image": "https://yt3.googleusercontent.com/UxIqHPkcjDbMkYpe9Xy9PdiUytlu0irwThqGSOEDjZvlHnOgjHJALhFif2o55CbRRnG6FhcFJg=s900-c-k-c0x00ffffff-no-rj",
     "feed": {
       "format": "youtube",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYQPTeY3HOk0BprrGuCWCaA"
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDL8iG133RjNk1lj8yszILw"
     },
     "login": "none"
   },

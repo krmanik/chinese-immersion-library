@@ -2,8 +2,9 @@
 """Check every resource URL (and feed URL with --feeds) and report broken ones.
 
 Many Chinese sites block foreign IPs or bots (403/412/429/451, timeouts), so
-those are reported as "blocked" warnings, not failures. Only 404/410, DNS
-errors and 5xx count as broken.
+those are reported as "blocked" warnings, not failures. 567 is the block page of
+Tencent EdgeOne's firewall, so it counts as blocked too. Only 404/410 and other
+5xx count as broken.
 
 Usage:
     python3 scripts/check_links.py [--feeds] [--json report.json]
@@ -17,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
-BLOCKED = {401, 403, 405, 412, 418, 429, 451, 999}
+BLOCKED = {401, 403, 405, 412, 418, 429, 451, 567, 999}
 
 
 def status(url):
