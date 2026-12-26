@@ -163,5 +163,30 @@
     ],
     "name_zh": "维基文库童话",
     "login": "none"
+  },
+  {
+    "id": "coal-in-the-snow",
+    "name": "雪中送炭 Coal in the Snow",
+    "url": "https://coalinthesnow.org/zh/",
+    "description": "Short true stories in Chinese and English side by side, with optional pinyin, about people from other countries who helped China.",
+    "category": "stories",
+    "type": "website",
+    "tags": [
+      "history",
+      "pinyin",
+      "parallel-text"
+    ],
+    "level": [
+      "intermediate"
+    ],
+    "for_learners": false,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
 ]
