@@ -8,7 +8,7 @@
   "web_icon": "circle-play",
   "description": "YouTube channels made for learners: comprehensible input, lessons, grammar."
  },
- "data_version": "72df0605eee0",
+ "data_version": "21925e061e29",
  "count": 61,
  "resources": [
   {
@@ -969,10 +969,10 @@
   {
    "id": "lazy-chinese",
    "name": "Lazy Chinese",
-   "url": "https://www.youtube.com/@Lazy-Chinese",
+   "url": "https://www.lazychinese.com/",
    "description": "Chinese-only comprehensible-input stories, culture and casual talk with visual support.",
    "category": "learn_video",
-   "type": "youtube",
+   "type": "website",
    "level": [
     "beginner",
     "intermediate"
@@ -980,7 +980,7 @@
    "script": "simplified",
    "region": "cn",
    "language": "zh",
-   "pricing": "free",
+   "pricing": "freemium",
    "tags": [
     "comprehensible-input",
     "stories"
@@ -988,21 +988,11 @@
    "for_learners": true,
    "dialect": "mandarin",
    "platforms": [
-    "web",
-    "ios",
-    "android"
+    "web"
    ],
-   "login": "none",
-   "subtitles": "free",
-   "recommended": true,
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjSFDgRCzh_1ZPhxChVgK7Q"
-   },
-   "ids": {
-    "youtube_channel_id": "UCjSFDgRCzh_1ZPhxChVgK7Q"
-   },
-   "image": "https://yt3.googleusercontent.com/jwxSWhwhNv0nckyrslp6GDNUe-9ZFMp_GQMc4dsqFW8Gt8ZBU2VcaqBiQqoX98QUAtDVYWGTV4k=s900-c-k-c0x00ffffff-no-rj"
+   "login": "partial",
+   "recommended": false,
+   "notes": "The YouTube channel (@Lazy-Chinese) was suspended in December 2026 after a hacking incident, according to the site; the videos are still available here."
   },
   {
    "id": "learn-chinese-online",

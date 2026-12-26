@@ -1,6 +1,6 @@
 {
- "data_version": "72df0605eee0",
- "count": 447,
+ "data_version": "21925e061e29",
+ "count": 446,
  "feeds": [
   {
    "id": "acquire-mandarin",
@@ -287,17 +287,6 @@
     "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_HW6aVLpyvPIhc7w8YA8Ag"
    },
    "image": "https://yt3.googleusercontent.com/ytc/AIdro_nUTe1PtS1BSxazfC1-Qt8fdWS6c9TQRjcOy8XkOHMMwE4=s900-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "id": "lazy-chinese",
-   "name": "Lazy Chinese",
-   "category": "learn_video",
-   "type": "youtube",
-   "feed": {
-    "format": "youtube",
-    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjSFDgRCzh_1ZPhxChVgK7Q"
-   },
-   "image": "https://yt3.googleusercontent.com/jwxSWhwhNv0nckyrslp6GDNUe-9ZFMp_GQMc4dsqFW8Gt8ZBU2VcaqBiQqoX98QUAtDVYWGTV4k=s900-c-k-c0x00ffffff-no-rj"
   },
   {
    "id": "learn-chinese-online",

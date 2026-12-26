@@ -54,13 +54,17 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**784 resources, 136 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**784 resources, 135 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
 ### Learn Chinese: Video
 
 学中文视频 · YouTube channels made for learners: comprehensible input, lessons, grammar.
+
+<img src="assets/icons/globe.svg" width="16" height="16" alt=""> **Websites**
+
+- [Lazy Chinese](https://www.lazychinese.com/) - Chinese-only comprehensible-input stories, culture and casual talk with visual support. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Freemium · Some content needs login</sub>
 
 <img src="assets/icons/youtube.svg" width="16" height="16" alt=""> **YouTube**
 
@@ -90,7 +94,6 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Harbin Mandarin](https://www.youtube.com/@HarbinMandarin) - Popular Chinese lessons and culture videos from Harbin. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual</sub>
 - [Hit Chinese](https://www.youtube.com/@HitChinese) - Beginner lessons using writing, drawing and body language. <sub>*For learners* · Beginner · 简 · CN</sub>
 - [Kevin in Shanghai](https://www.youtube.com/@KevininShanghai) - Skits, street interviews and commentary on everyday life in China. <sub>*For learners* · Intermediate–Advanced · 简 · CN · Bilingual</sub>
-- [Lazy Chinese](https://www.youtube.com/@Lazy-Chinese) - Chinese-only comprehensible-input stories, culture and casual talk with visual support. <sub>**Pick** · *For learners* · Beginner–Intermediate · 简 · CN · Subtitles</sub>
 - [Learn Chinese Online](https://www.youtube.com/@LearnChineseOnline) - Structured beginner course videos. <sub>*For learners* · Beginner · 简 · CN · English</sub>
 - [Learn Chinese Through Podcast](https://www.youtube.com/@LearnChineseThroughPodcast) - Podcast-style Mandarin listening practice with subtitles. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Subtitles</sub>
 - [Learn Chinese with Litao](https://www.youtube.com/@LitaoChinese) - Pronunciation-focused lessons on pinyin, tones and common mistakes. <sub>*For learners* · Beginner · 简 · CN · English</sub>
