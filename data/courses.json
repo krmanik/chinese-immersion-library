@@ -645,5 +645,31 @@
       "web"
     ],
     "login": "none"
+  },
+  {
+    "id": "minglecue-mandarin-conversation-pairs",
+    "name": "聊一句，再追问 MingleCue Mandarin Conversation Pairs",
+    "url": "https://minglecue.com/human-bingo-questions/#mandarin",
+    "description": "Free one-page printable (PDF) with 16 Mandarin questions and a follow-up for each, for a ten-minute conversation activity in pairs.",
+    "category": "courses",
+    "type": "website",
+    "tags": [
+      "conversation",
+      "printable",
+      "speaking"
+    ],
+    "level": [
+      "intermediate"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
 ]
