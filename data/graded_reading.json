@@ -686,5 +686,35 @@
     ],
     "login": "partial",
     "notes": "Readings and guest drafting work without an account; saving and AI feedback need one, with monthly limits on the free tier."
+  },
+  {
+    "id": "hsk-read",
+    "name": "HSK Read",
+    "url": "https://hskread.com/articles",
+    "description": "About 370 short graded stories and articles, each written for one HSK level (mostly HSK 1-6), with optional pinyin, translations, synthesized audio and comprehension questions.",
+    "category": "graded_reading",
+    "type": "website",
+    "tags": [
+      "hsk",
+      "stories",
+      "audio",
+      "pinyin"
+    ],
+    "level": [
+      "beginner",
+      "intermediate"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "freemium",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "login": "partial",
+    "notes": "Stories are free to read on the web; audio and word lookups need a free account, which has daily limits; optional paid Pro."
   }
 ]
