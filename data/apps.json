@@ -486,5 +486,33 @@
       "web"
     ],
     "login": "none"
+  },
+  {
+    "id": "rustype",
+    "name": "Rustype",
+    "url": "https://github.com/poopsterbate/Rustype",
+    "description": "An offline Pinyin keyboard that shows tones and English definitions as you type, so you can check which word you mean without leaving the sentence.",
+    "category": "apps",
+    "type": "app",
+    "tags": [
+      "pinyin",
+      "tones",
+      "typing",
+      "vocabulary"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "both",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [],
+    "login": "none",
+    "notes": "Available for Windows, macOS and Linux (Debian or Ubuntu with IBus)."
   }
 ]
